@@ -1,5 +1,5 @@
-streamlit
-numpy
-scikit-learn
-joblib
-tensorflow-cpu
+streamlit==1.59.0
+numpy==1.26.4
+scikit-learn==1.5.2
+joblib==1.4.2
+tensorflow==2.16.1
